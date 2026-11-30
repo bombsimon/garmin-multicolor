@@ -1,0 +1,49 @@
+{
+  "time": {
+    "centerX": 227,
+    "centerY": 230,
+    "outlineWidth": 4,
+    "shadowOffset": 5
+  },
+  "banner": {
+    "topAtCenter": 78,
+    "bottomAtCenter": 123,
+    "slope": -0.12
+  },
+  "date": {
+    "centerX": 229,
+    "centerY": 101
+  },
+  "secondsHand": {
+    "length": 203,
+    "width": 4
+  },
+  "heartRate": {
+    "boxX": 78,
+    "boxY": 290,
+    "boxWidth": 108,
+    "boxHeight": 50,
+    "textCenterX": 148,
+    "textCenterY": 315,
+    "iconCenterX": 97,
+    "iconCenterY": 316,
+    "iconSize": 20
+  },
+  "battery": {
+    "boxX": 250,
+    "boxY": 306,
+    "boxWidth": 126,
+    "boxHeight": 34,
+    "textCenterX": 313,
+    "textCenterY": 323
+  },
+  "steps": {
+    "bandTop": 370,
+    "bandBottom": 397,
+    "textCenterX": 227,
+    "textCenterY": 383
+  },
+  "alwaysOn": {
+    "burnInShiftRange": 10
+  }
+}

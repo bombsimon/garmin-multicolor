@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="130" viewBox="0 0 700 130">
+  <defs>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E83A1E"/>
+      <stop offset="0.14" stop-color="#F07D20"/>
+      <stop offset="0.28" stop-color="#FCFA32"/>
+      <stop offset="0.42" stop-color="#6EFA28"/>
+      <stop offset="0.56" stop-color="#6EFFFA"/>
+      <stop offset="0.7" stop-color="#1E55FF"/>
+      <stop offset="0.84" stop-color="#8728FA"/>
+      <stop offset="1" stop-color="#F040F0"/>
+    </linearGradient>
+  </defs>
+  <g font-family="'Comic Sans MS', 'Comic Neue', 'Chalkboard SE', cursive" font-size="92" font-weight="bold" text-anchor="middle" stroke-linejoin="round">
+    <text x="357" y="102" fill="#1020F0" stroke="#1020F0" stroke-width="12">MULTICOLOR</text>
+    <text x="350" y="95" fill="url(#rainbow)" stroke="#66EE33" stroke-width="12" paint-order="stroke">MULTICOLOR</text>
+  </g>
+</svg>

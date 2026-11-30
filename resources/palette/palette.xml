@@ -1,0 +1,5 @@
+<resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <!-- Colours as "#RRGGBB", also read by tools/generate_background.py. The heart rate underlay is the
+         rainbow colour behind its box, used to fade the text since text cannot be drawn translucent. -->
+    <jsonData id="Palette" filename="palette.json" />
+</resources>

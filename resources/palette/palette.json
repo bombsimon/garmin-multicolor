@@ -1,0 +1,44 @@
+{
+  "rainbow": [
+    [0, "#E83A1E"],
+    [40, "#F07D20"],
+    [80, "#FAE128"],
+    [100, "#FCFA32"],
+    [140, "#6EFA28"],
+    [180, "#6EFFFA"],
+    [205, "#50AFFF"],
+    [235, "#1E55FF"],
+    [260, "#141EFA"],
+    [290, "#8728FA"],
+    [320, "#EB3CF0"],
+    [345, "#F0376E"],
+    [360, "#E83A1E"]
+  ],
+  "banner": {
+    "fill": "#DC3219"
+  },
+  "time": {
+    "fill": "#F040F0",
+    "outline": "#66EE33",
+    "shadow": "#1020F0"
+  },
+  "date": {
+    "text": "#FFF02A"
+  },
+  "secondsHand": {
+    "fill": "#66FF33"
+  },
+  "heartRate": {
+    "box": "#000000",
+    "text": "#70F030",
+    "underlay": "#2B6DFF"
+  },
+  "battery": {
+    "box": "#8C1C0F",
+    "text": "#F0F0F0"
+  },
+  "steps": {
+    "band": "#FFFC32",
+    "text": "#1A28E0"
+  }
+}
