@@ -44,5 +44,5 @@ monkeyc -f monkey.jungle -d venu445mm -o bin/multicolor.prg -y developer_key.der
 monkeydo bin/multicolor.prg venu445mm
 ```
 
-[rafiki-talk]: https://youtu.be/pVqplfNHhdo
+[rafiki-talk]: https://youtu.be/pVqplfNHhdo?t=105
 [devices]: https://developer.garmin.com/connect-iq/compatible-devices/
