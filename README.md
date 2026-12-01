@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/venu3.png" alt="Multicolor on a Venu 3" width="300">
+  <img src="assets/venu3.png" alt="Multicolor on a Venu 3" width="300">
 </p>
 <!-- markdownlint-enable -->
 

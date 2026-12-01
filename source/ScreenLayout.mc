@@ -7,7 +7,6 @@ import Toybox.WatchUi;
 class ScreenLayout {
     var timeCenterX as Number;
     var timeCenterY as Number;
-    var timeOutlineWidth as Number;
     var timeShadowOffset as Number;
 
     var dateCenterX as Number;
@@ -52,7 +51,6 @@ class ScreenLayout {
 
         timeCenterX = time["centerX"] as Number;
         timeCenterY = time["centerY"] as Number;
-        timeOutlineWidth = time["outlineWidth"] as Number;
         timeShadowOffset = time["shadowOffset"] as Number;
 
         dateCenterX = date["centerX"] as Number;

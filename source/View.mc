@@ -19,8 +19,9 @@ class GarminMulticolorView extends WatchUi.WatchFace {
     private var _isSleeping as Boolean = false;
     private var _animationTimer as Timer.Timer?;
 
-    // Placeholders until the custom font exists, swap for WatchUi.loadResource(Rez.Fonts.*).
+    // Replaced by the bundled fonts once the view is laid out.
     private var _timeFont as FontType = Graphics.FONT_NUMBER_HOT;
+    private var _timeOutlineFont as FontType = Graphics.FONT_NUMBER_HOT;
     private var _dateFont as FontType = Graphics.FONT_MEDIUM;
     private var _heartRateFont as FontType = Graphics.FONT_SMALL;
     private var _batteryFont as FontType = Graphics.FONT_XTINY;
@@ -31,11 +32,20 @@ class GarminMulticolorView extends WatchUi.WatchFace {
         WatchFace.initialize();
     }
 
-    //! Loads the background bitmap, layout and colours once the view is attached to the screen.
+    //! Loads the background bitmap, fonts, layout and colours once the view is attached to the screen.
     function onLayout(dc as Dc) as Void {
         _layout = new ScreenLayout();
         _palette = new ColorPalette();
         _background = WatchUi.loadResource(Rez.Drawables.Background) as BitmapResource;
+        _timeFont = WatchUi.loadResource(Rez.Fonts.Time) as FontResource;
+        _timeOutlineFont = WatchUi.loadResource(Rez.Fonts.TimeOutline) as FontResource;
+        _dateFont = WatchUi.loadResource(Rez.Fonts.Date) as FontResource;
+        _heartRateFont = WatchUi.loadResource(Rez.Fonts.HeartRate) as FontResource;
+
+        // Battery and steps share one font to save an atlas.
+        var batteryStepsFont = WatchUi.loadResource(Rez.Fonts.BatterySteps) as FontResource;
+        _batteryFont = batteryStepsFont;
+        _stepsFont = batteryStepsFont;
     }
 
     //! Redraws the whole face, or only the minimal always-on time when asleep on an AMOLED display.
@@ -124,13 +134,17 @@ class GarminMulticolorView extends WatchUi.WatchFace {
         var x = layout.timeCenterX + shiftX;
         var y = layout.timeCenterY + shiftY;
 
+        var justification = Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER;
+
         // Only the outline stays lit, a filled time would exceed the always-on pixel budget.
-        drawTextOutline(dc, x, y, _timeFont, timeText, palette.timeOutline, 2);
+        dc.setColor(palette.timeOutline, Graphics.COLOR_TRANSPARENT);
+        dc.drawText(x, y, _timeOutlineFont, timeText, justification);
         dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
-        dc.drawText(x, y, _timeFont, timeText, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+        dc.drawText(x, y, _timeFont, timeText, justification);
     }
 
     //! Draws the time with its blue shadow, green outline and pink fill.
+    //! The outline font has the same advances as the time font, so both line up when drawn at the same point.
     private function drawTime(dc as Dc, timeText as String) as Void {
         var palette = _palette as ColorPalette;
         var layout = _layout as ScreenLayout;
@@ -140,42 +154,12 @@ class GarminMulticolorView extends WatchUi.WatchFace {
         var shadowX = x + layout.timeShadowOffset;
         var shadowY = y + layout.timeShadowOffset;
 
-        drawTextOutline(
-            dc,
-            shadowX,
-            shadowY,
-            _timeFont,
-            timeText,
-            palette.timeShadow,
-            layout.timeOutlineWidth
-        );
-        drawTextOutline(dc, x, y, _timeFont, timeText, palette.timeOutline, layout.timeOutlineWidth);
+        dc.setColor(palette.timeShadow, Graphics.COLOR_TRANSPARENT);
+        dc.drawText(shadowX, shadowY, _timeOutlineFont, timeText, justification);
+        dc.setColor(palette.timeOutline, Graphics.COLOR_TRANSPARENT);
+        dc.drawText(x, y, _timeOutlineFont, timeText, justification);
         dc.setColor(palette.timeFill, Graphics.COLOR_TRANSPARENT);
         dc.drawText(x, y, _timeFont, timeText, justification);
-    }
-
-    //! Draws an outline by stamping the text in a ring around its position.
-    //! A stand-in until the custom font has outlines built in.
-    private function drawTextOutline(
-        dc as Dc,
-        x as Number,
-        y as Number,
-        font as FontType,
-        text as String,
-        color as Number,
-        width as Number
-    ) as Void {
-        var justification = Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER;
-        var stampCount = 16;
-
-        dc.setColor(color, Graphics.COLOR_TRANSPARENT);
-
-        for (var stampIndex = 0; stampIndex < stampCount; stampIndex++) {
-            var angle = (2 * Math.PI * stampIndex) / stampCount;
-            var offsetX = Math.round(Math.cos(angle) * width).toNumber();
-            var offsetY = Math.round(Math.sin(angle) * width).toNumber();
-            dc.drawText(x + offsetX, y + offsetY, font, text, justification);
-        }
     }
 
     //! Draws the date tilted along the banner, re-rendering the text only when the date changes.

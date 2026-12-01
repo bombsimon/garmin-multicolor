@@ -1,0 +1,31 @@
+info face="Comic Relief Regular" size=36 bold=0 italic=0 charset="32-33,45,48-57,65,68-70,72-73,77-79,82-85,87" unicode=1 stretchH=100 smooth=1 aa=1 padding=1,1,1,1 spacing=1,1 outline=0
+common lineHeight=50 base=38 scaleW=166 scaleH=148 pages=1 packed=0 alphaChnl=0 redChnl=4 greenChnl=4 blueChnl=4
+page id=0 file="comic_relief_date.png"
+chars count=27
+char id=32 x=0 y=0 width=0 height=0 xoffset=0 yoffset=0 xadvance=11 page=0 chnl=15
+char id=33 x=41 y=0 width=10 height=35 xoffset=-1 yoffset=7 xadvance=9 page=0 chnl=15
+char id=45 x=0 y=141 width=16 height=7 xoffset=0 yoffset=25 xadvance=15 page=0 chnl=15
+char id=48 x=118 y=75 width=24 height=32 xoffset=-1 yoffset=9 xadvance=22 page=0 chnl=15
+char id=49 x=0 y=108 width=17 height=32 xoffset=0 yoffset=9 xadvance=17 page=0 chnl=15
+char id=50 x=18 y=108 width=22 height=32 xoffset=0 yoffset=9 xadvance=22 page=0 chnl=15
+char id=51 x=41 y=108 width=21 height=32 xoffset=0 yoffset=9 xadvance=22 page=0 chnl=15
+char id=52 x=63 y=108 width=25 height=32 xoffset=-2 yoffset=9 xadvance=22 page=0 chnl=15
+char id=53 x=143 y=75 width=23 height=32 xoffset=0 yoffset=9 xadvance=22 page=0 chnl=15
+char id=54 x=89 y=108 width=22 height=32 xoffset=0 yoffset=9 xadvance=22 page=0 chnl=15
+char id=55 x=52 y=0 width=25 height=33 xoffset=-1 yoffset=9 xadvance=22 page=0 chnl=15
+char id=56 x=112 y=108 width=22 height=32 xoffset=0 yoffset=9 xadvance=22 page=0 chnl=15
+char id=57 x=135 y=108 width=22 height=32 xoffset=0 yoffset=9 xadvance=22 page=0 chnl=15
+char id=65 x=78 y=0 width=26 height=32 xoffset=0 yoffset=9 xadvance=27 page=0 chnl=15
+char id=68 x=105 y=0 width=26 height=32 xoffset=1 yoffset=9 xadvance=26 page=0 chnl=15
+char id=69 x=0 y=42 width=23 height=32 xoffset=0 yoffset=9 xadvance=23 page=0 chnl=15
+char id=70 x=24 y=42 width=22 height=32 xoffset=1 yoffset=9 xadvance=22 page=0 chnl=15
+char id=72 x=47 y=42 width=28 height=32 xoffset=0 yoffset=9 xadvance=28 page=0 chnl=15
+char id=73 x=76 y=42 width=22 height=32 xoffset=-1 yoffset=9 xadvance=20 page=0 chnl=15
+char id=77 x=132 y=0 width=34 height=32 xoffset=-1 yoffset=9 xadvance=32 page=0 chnl=15
+char id=78 x=99 y=42 width=30 height=32 xoffset=0 yoffset=9 xadvance=29 page=0 chnl=15
+char id=79 x=130 y=42 width=30 height=32 xoffset=0 yoffset=9 xadvance=29 page=0 chnl=15
+char id=82 x=0 y=75 width=23 height=32 xoffset=0 yoffset=9 xadvance=23 page=0 chnl=15
+char id=83 x=24 y=75 width=26 height=32 xoffset=0 yoffset=9 xadvance=25 page=0 chnl=15
+char id=84 x=51 y=75 width=28 height=32 xoffset=0 yoffset=9 xadvance=25 page=0 chnl=15
+char id=85 x=0 y=0 width=40 height=41 xoffset=-13 yoffset=0 xadvance=27 page=0 chnl=15
+char id=87 x=80 y=75 width=37 height=32 xoffset=0 yoffset=9 xadvance=38 page=0 chnl=15

@@ -1,0 +1,9 @@
+<fonts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <!-- Glyphs are white on opaque black, the compiler reads coverage from brightness rather than alpha. -->
+    <font id="Time" filename="comic_relief_time.fnt" filter="0123456789:" antialias="true" />
+    <!-- Same metrics as Time with a 4px stroke, drawn underneath it as the outline and shadow. -->
+    <font id="TimeOutline" filename="comic_relief_time_outline.fnt" filter="0123456789:" antialias="true" />
+    <font id="Date" filename="comic_relief_date.fnt" filter="ADEFHIMNORSTUW0123456789! " antialias="true" />
+    <font id="HeartRate" filename="comic_relief_heart_rate.fnt" filter="0123456789-" antialias="true" />
+    <font id="BatterySteps" filename="courier_prime_battery_steps.fnt" filter="ABEPST0123456789%,/ " antialias="true" />
+</fonts>
