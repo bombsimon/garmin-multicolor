@@ -4,7 +4,7 @@
         Use "Monkey C: Edit Application" from the Visual Studio Code command palette
         to update the application attributes.
     -->
-    <iq:application id="67f6f7df-990d-4c04-85b6-59b49d1a9a03" type="watchface" name="@Strings.AppName" entry="GarminMulticolorApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.2.0">
+    <iq:application id="2cd196dc-95c4-45f9-b2a8-0a3e50c475ae" type="watchface" name="@Strings.AppName" entry="GarminMulticolorApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.2.0">
 
         <!--
             Use the following from the Visual Studio Code comand palette to edit
