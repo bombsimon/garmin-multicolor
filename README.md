@@ -33,8 +33,8 @@ now available on your wrist whether you asked for it or not.
 
 ## Supported devices
 
-All [Connect IQ devices][devices] with a round 454x454 screen, for now. More
-resolutions may follow if the rainbow demands it.
+Recent round [Connect IQ devices][devices] with enhanced graphics, both AMOLED
+(360x360, 390x390, 416x416 and 454x454) and MIP (240x240, 260x260 and 280x280).
 
 ## Development
 

@@ -1,0 +1,16 @@
+info face="Comic Relief Regular" size=27 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
+common lineHeight=39 base=29 scaleW=64 scaleH=65 pages=1 packed=0 alphaChnl=0 redChnl=4 greenChnl=4 blueChnl=4
+page id=0 file="comic_relief_heart_rate.png"
+chars count=12
+char id=35 x=30 y=44 width=23 height=21 xoffset=0 yoffset=8 xadvance=26 page=0 chnl=15
+char id=45 x=54 y=44 width=9 height=3 xoffset=1 yoffset=20 xadvance=12 page=0 chnl=15
+char id=48 x=0 y=0 width=16 height=21 xoffset=0 yoffset=9 xadvance=17 page=0 chnl=15
+char id=49 x=17 y=0 width=9 height=21 xoffset=2 yoffset=9 xadvance=13 page=0 chnl=15
+char id=50 x=27 y=0 width=13 height=21 xoffset=2 yoffset=9 xadvance=17 page=0 chnl=15
+char id=51 x=41 y=0 width=14 height=21 xoffset=1 yoffset=9 xadvance=17 page=0 chnl=15
+char id=52 x=0 y=22 width=16 height=21 xoffset=0 yoffset=9 xadvance=17 page=0 chnl=15
+char id=53 x=17 y=22 width=15 height=21 xoffset=1 yoffset=9 xadvance=17 page=0 chnl=15
+char id=54 x=33 y=22 width=14 height=21 xoffset=1 yoffset=9 xadvance=17 page=0 chnl=15
+char id=55 x=48 y=22 width=16 height=21 xoffset=0 yoffset=9 xadvance=17 page=0 chnl=15
+char id=56 x=0 y=44 width=14 height=21 xoffset=1 yoffset=9 xadvance=17 page=0 chnl=15
+char id=57 x=15 y=44 width=14 height=21 xoffset=1 yoffset=9 xadvance=17 page=0 chnl=15
