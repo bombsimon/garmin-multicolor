@@ -40,6 +40,7 @@ resolutions may follow if the rainbow demands it.
 
 ```sh
 uv run tools/generate_background.py   # after changing layout.json or palette.json
+uv run tools/generate_fonts.py        # after changing font sizes or characters
 monkeyc -f monkey.jungle -d venu445mm -o bin/multicolor.prg -y developer_key.der
 monkeydo bin/multicolor.prg venu445mm
 ```
