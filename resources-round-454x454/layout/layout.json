@@ -22,11 +22,8 @@
     "boxY": 290,
     "boxWidth": 108,
     "boxHeight": 50,
-    "textCenterX": 148,
-    "textCenterY": 315,
-    "iconCenterX": 97,
-    "iconCenterY": 316,
-    "iconSize": 20
+    "textCenterX": 132,
+    "textCenterY": 315
   },
   "battery": {
     "boxX": 250,

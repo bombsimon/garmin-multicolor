@@ -30,7 +30,6 @@ function screenLayoutKeepsHeartRateInsideItsBox(logger as Logger) as Boolean {
     var boxRight = layout.heartRateBoxX + layout.heartRateBoxWidth;
     var boxBottom = layout.heartRateBoxY + layout.heartRateBoxHeight;
 
-    Test.assert(layout.heartIconCenterX > layout.heartRateBoxX && layout.heartIconCenterX < boxRight);
     Test.assert(layout.heartRateTextCenterX > layout.heartRateBoxX && layout.heartRateTextCenterX < boxRight);
     Test.assert(layout.heartRateTextCenterY > layout.heartRateBoxY && layout.heartRateTextCenterY < boxBottom);
 

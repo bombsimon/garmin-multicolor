@@ -253,35 +253,15 @@ class GarminMulticolorView extends WatchUi.WatchFace {
             layout.heartRateBoxWidth,
             layout.heartRateBoxHeight
         );
-        // Opaque and pre-mixed like the text, a translucent heart would show where its shapes overlap.
-        dc.setFill(opaque(textColor));
-        drawHeartIcon(dc);
         dc.setColor(textColor, Graphics.COLOR_TRANSPARENT);
+        // The heart is the # glyph of the heart rate font, so it fades with the text and sits a fixed gap from it.
         dc.drawText(
             layout.heartRateTextCenterX,
             layout.heartRateTextCenterY,
             _heartRateFont,
-            heartRateText,
+            "#" + heartRateText,
             Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER
         );
-    }
-
-    //! Fills a heart shape from two circles and a triangle using the current fill colour.
-    private function drawHeartIcon(dc as Dc) as Void {
-        var layout = _layout as ScreenLayout;
-        var centerX = layout.heartIconCenterX;
-        var centerY = layout.heartIconCenterY;
-        var size = layout.heartIconSize;
-        var lobeRadius = size / 4;
-        var lobeY = centerY - lobeRadius;
-
-        dc.fillCircle(centerX - lobeRadius, lobeY, lobeRadius);
-        dc.fillCircle(centerX + lobeRadius, lobeY, lobeRadius);
-        dc.fillPolygon([
-            [centerX - size / 2, lobeY + 1],
-            [centerX + size / 2, lobeY + 1],
-            [centerX, centerY + size / 2],
-        ]);
     }
 
     //! Converts a 0xRRGGBB colour to a fully opaque 0xAARRGGBB colour.

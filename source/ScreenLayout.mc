@@ -22,9 +22,6 @@ class ScreenLayout {
     var heartRateBoxHeight as Number;
     var heartRateTextCenterX as Number;
     var heartRateTextCenterY as Number;
-    var heartIconCenterX as Number;
-    var heartIconCenterY as Number;
-    var heartIconSize as Number;
 
     var batteryTextCenterX as Number;
     var batteryTextCenterY as Number;
@@ -67,9 +64,6 @@ class ScreenLayout {
         heartRateBoxHeight = heartRate["boxHeight"] as Number;
         heartRateTextCenterX = heartRate["textCenterX"] as Number;
         heartRateTextCenterY = heartRate["textCenterY"] as Number;
-        heartIconCenterX = heartRate["iconCenterX"] as Number;
-        heartIconCenterY = heartRate["iconCenterY"] as Number;
-        heartIconSize = heartRate["iconSize"] as Number;
 
         batteryTextCenterX = battery["textCenterX"] as Number;
         batteryTextCenterY = battery["textCenterY"] as Number;
