@@ -21,6 +21,15 @@ function opacityAtRepeatsEveryCycle(logger as Logger) as Boolean {
 }
 
 (:test)
+function opacityAtHandlesWrappedTimer(logger as Logger) as Boolean {
+    Test.assertEqual(HeartRateFade.opacityAt(-250), 0);
+    Test.assertEqual(HeartRateFade.opacityAt(-1250), 255);
+    Test.assertEqual(HeartRateFade.opacityAt(-2147483647), 170);
+
+    return true;
+}
+
+(:test)
 function blendColorMixesChannels(logger as Logger) as Boolean {
     Test.assertEqual(HeartRateFade.blendColor(0x70F030, 0x2B6DFF, 255), 0x70F030);
     Test.assertEqual(HeartRateFade.blendColor(0x70F030, 0x2B6DFF, 0), 0x2B6DFF);

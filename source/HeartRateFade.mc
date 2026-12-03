@@ -8,7 +8,10 @@ module HeartRateFade {
 
     //! Returns the box opacity (0-255) for a millisecond timestamp, cycling through `OPACITY_STEPS`.
     function opacityAt(elapsedMilliseconds as Number) as Number {
-        var stepIndex = (elapsedMilliseconds / STEP_DURATION_MILLISECONDS) % OPACITY_STEPS.size();
+        var stepCount = OPACITY_STEPS.size();
+        // The system timer wraps to negative after about 25 days of uptime, and `%` keeps the sign.
+        var stepIndex = ((elapsedMilliseconds / STEP_DURATION_MILLISECONDS) % stepCount + stepCount)
+            % stepCount;
 
         return OPACITY_STEPS[stepIndex];
     }
